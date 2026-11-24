@@ -113,6 +113,13 @@ dpct-run-individual https://www.comet.com/pendulum-v1/cumulative-reward-random-s
 dpct-run-individual C:\\tmp\\comet\\pendulum-v1\\cumulative-reward-random-structure-direct-top-smooth-fixed-thresholds\\c95533bb2ae24e8e9c6f245fa05701b2\\best_individual-level0-index-2.json --run --render
 
 
+dpct-run-individual https://www.comet.com/pendulum-v1/cumulative-reward-random-structure-direct-top-smooth-fixed-thresholds-nevals3/915768b84d584ab4a01df300e08f1266 --run --render
+
+dpct-run-individual https://www.comet.com/pendulum-v1/cumulative-reward-random-structure-direct-top-smooth-fixed-thresholds-nevals3/ac446522a17d4707812127544b1b90c1 --run --render --steps 200
+
+
+
+
 
 ```
 
