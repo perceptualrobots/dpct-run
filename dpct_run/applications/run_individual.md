@@ -15,6 +15,15 @@ dpct-run-individual samples/configs/legacy/CartPole-6150fd-reward.properties --s
 dpct-run-individual samples/configs/legacy/CartPole-6150fd-reward.properties --run --steps 500 --seed 1 --iterations 3
 ```
 
+```sh
+
+dpct-run-individual https://www.comet.com/cartpole-v1/rms-adjusted/192454d21dc44693a4b84e98e882d366 --run
+
+dpct-run-individual C:\\MyDownloads\\best_individual_gen_0001.json --run --render  --early-termination
+
+```
+
+
 ## LunarLander
 
 ### Legacy .properties config examples
