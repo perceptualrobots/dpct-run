@@ -128,6 +128,7 @@ dpct-run-individual https://www.comet.com/pendulum-v1/cumulative-reward-random-s
 
 dpct-run-individual https://www.comet.com/pendulum-v1/cumulative-reward-random-structure-direct-top-smooth-full-horizon-nevals3/44ddb217aa324362ab95ae633fade27c --run --render
 
+### dpct-run-individual https://www.comet.com/pendulum-v1/cumulative-reward-random-structure-direct-top-smooth-full-horizon-nevals3/44ddb217aa324362ab95ae633fade27c --run --render
 
 
 
